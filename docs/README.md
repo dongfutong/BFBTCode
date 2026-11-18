@@ -15,10 +15,14 @@ BFBT Code 和 BFBTbridge 需要试用或会员；新用户注册后有 90 天试
 - [登录](login/README.md)
 - [第一次使用](usage/README.md)
 - [Desktop 设置](settings/README.md)
+- [安装技能](skills/README.md)
+- [配置 MCP](mcp/README.md)
 - [会员权益](token/README.md)
 - [用手机远控桌面版](remote/desktop.md)
 - [用手机远控终端版](remote/tui.md)
 - [常见问题](troubleshooting.md)
 - 产品 FAQ：<https://www.dtrony.com/docs/faq>
+- 技能（官网）：<https://www.dtrony.com/docs/skills>
+- MCP（官网）：<https://www.dtrony.com/docs/mcp>
 
 安装包只从 GitHub/Gitee 的 Release 或官网下载中心获取。若当前版本没有适合系统的安装包，请通过 [问题反馈](../SUPPORT.md) 联系维护者。

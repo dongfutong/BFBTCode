@@ -37,6 +37,8 @@ API Key 相当于密码，不要发给别人，也不要贴到聊天或截图里
 - 恢复会话：继续之前的工作。
 - 附加文件：只选择完成任务所需的文件，避免上传敏感信息。
 - 中止任务：任务运行期间使用停止按钮。
+- 安装技能：见 [安装技能](../skills/README.md) 或 <https://www.dtrony.com/docs/skills>。
+- 配置 MCP：见 [配置 MCP](../mcp/README.md) 或 <https://www.dtrony.com/docs/mcp>。
 - 手机远控：见 [远控桌面版](../remote/desktop.md) 和 [远控终端版](../remote/tui.md)。
 
 BFBT Code 可能读取、修改项目文件或执行工具操作。请先备份重要文件，并审查模型输出。BFBT Code 需要试用或会员；会员费不含大模型 Token。
